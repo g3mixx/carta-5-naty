@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>carta #5</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="miMusica" loop>
+        <source src="cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="pantalla-inicio" class="contenedor">
+        <div class="corazon-icono">💕</div>
+        <h1 class="titulo-inicio">Dale click ⬇️
+        </h1>
+        <button id="btn-abrir" onclick="abrirCarta()">(solo craks pueden)</button>
+    </div>
+
+    <div id="contenedor-carta" class="contenedor oculto">
+        <div class="carta">
+            <h2 class="saludo">Para Naty: </h2>
+            <div class="contenido-carta">
+                <p>El dia de hoy en el gym estuve escuchando una cancion que me hizo pensar mucho en ti, a veces me faltan palabras para expresar lo que siento contigo y hoy me di cuenta que es porque lo que vivo al estar contigo no es solo amor es una <strong>experiencia religiosa</strong>. Por eso la elegi como la cancion del dia de hoy.</p>
+                <p>Te amo, lo siento desde el fondo de mi alma y de mi corazon, estar contigo hace que todo se sienta mejor y mas bonito, al igual que la cancion siento que eres lo que tanto le pedia a Dios, alguien que me entendiera y me hiciera sentir yo mismo, te amo mas que lo que las palabras pueden expresar.</p>
+                <p>Quiero que siempre estemos juntos, gracias por ser quien eres, gracias por ser <strong>tú</strong>.</p>
+                <p class="firma">Con amor,</p>
+                <p class="nombre">emicici</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function abrirCarta() {
+            const audio = document.getElementById('miMusica');
+            audio.play().catch(e => console.log("Audio play blocked"));
+
+            document.getElementById('pantalla-inicio').classList.add('fade-out');
+            
+            setTimeout(() => {
+                document.getElementById('pantalla-inicio').style.display = 'none';
+                const carta = document.getElementById('contenedor-carta');
+                carta.classList.remove('oculto');
+                carta.classList.add('fade-in');
+            }, 600);
+        }
+    </script>
+</body>
+</html>

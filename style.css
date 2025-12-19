@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent; 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffe5ec;
+    font-family: 'Quicksand', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #774e5a;
+    overflow: hidden; 
+}
+
+.contenedor {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: opacity 0.6s ease;
+}
+
+.oculto {
+    display: none;
+    opacity: 0;
+}
+
+.corazon-icono {
+    font-size: 4rem; 
+    color: #ffb3c1;
+    margin-bottom: 20px;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.titulo-inicio {
+    font-weight: 300;
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#btn-abrir {
+    background-color: #fff;
+    border: none;
+    color: #ffb3c1;
+    padding: 18px 40px; 
+    font-size: 1.1rem;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(255, 179, 193, 0.4);
+}
+
+
+.carta {
+    background: #ffffff;
+    padding: 30px 25px;
+    width: 90%; 
+    max-width: 350px; 
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    border: 1px solid #fff;
+}
+
+.saludo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.2rem;
+    color: #ff8fa3;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.contenido-carta p {
+    line-height: 1.5;
+    margin-bottom: 12px;
+    font-size: 1rem;
+    text-align: left;
+}
+
+.firma {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    color: #ff8fa3;
+    text-align: right;
+}
+
+.nombre {
+    text-align: right;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.fade-out { opacity: 0; transform: scale(0.9); }
+
+.fade-in {
+    animation: aparecer 1s forwards;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
